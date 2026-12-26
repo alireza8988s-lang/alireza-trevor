@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alireza Trevor | Official</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080b12;color:#fff;font-family:tahoma,Arial;line-height:2}
+header{padding:55px 20px;text-align:center;background:linear-gradient(135deg,#111827,#202b42)}
+h1{font-size:35px;color:#55aaff}
+h2{color:#55aaff}
+p{color:#cbd5e1}
+.container{max-width:900px;margin:auto;padding:20px}
+.card{background:#111827;border:1px solid #263449;border-radius:16px;padding:22px;margin:18px 0}
+a{color:#55aaff;text-decoration:none}
+.btn{display:inline-block;background:#1479db;color:white;padding:10px 22px;border-radius:9px;margin:7px}
+.qr{width:170px;background:white;padding:10px;border-radius:12px}
+footer{text-align:center;padding:30px;color:#8794a8}
+</style>
+</head>
+<body>
+
+<header>
+<h1>ALIREZA REZAEI</h1>
+<h2>+ (TREVOR)</h2>
+<p>Aspiring Software Developer</p>
+<p>Python • Software Development • Automation • IT</p>
+<a class="btn" href="https://t.me/Ekebezan">ارتباط در تلگرام</a>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>درباره من</h2>
+<p>من علیرضا رضایی ملقب به ترور هستم؛ علاقه‌مند به برنامه‌نویسی، توسعه نرم‌افزار، فناوری اطلاعات و اتوماسیون.</p>
+<p>هدف من یادگیری، ساخت پروژه‌های کاربردی و پیشرفت در دنیای تکنولوژی است.</p>
+</div>
+
+<div class="card">
+<h2>مهارت‌ها</h2>
+<p>Python | HTML | CSS | JavaScript</p>
+<p>Software Development | Automation | IT</p>
+</div>
+
+<div class="card">
+<h2>پروژه‌ها</h2>
+<p>Alireza POS</p>
+<p>RAVEN App</p>
+<p>Auto Rap Studio</p>
+<p>TREVOR Projects</p>
+</div>
+
+<div class="card">
+<h2>وبلاگ من</h2>
+<p>به‌زودی مطالب آموزشی برنامه‌نویسی و تکنولوژی در این بخش منتشر می‌شود.</p>
+</div>
+
+<div class="card" style="text-align:center">
+<h2>ارتباط با من</h2>
+<p>Telegram: @Ekebezan</p>
+<a class="btn" href="https://t.me/Ekebezan">ورود به تلگرام</a>
+<br><br>
+<img class="qr" src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https%3A%2F%2Ft.me%2FEkebezan" alt="Telegram QR Code">
+</div>
+
+</div>
+
+<footer>
+© 2026 ALIREZA REZAEI | TREVOR
+</footer>
+
+</body>
+</html>
